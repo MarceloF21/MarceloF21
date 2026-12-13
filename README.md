@@ -2,7 +2,7 @@
 
 **Financial research and applied economics · Toronto, Canada**
 
-I study International Economics and Finance at Toronto Metropolitan University and work in branch banking at TD Bank Group. My independent projects explore how to check financial reports, compare investment strategies and interpret labour market data.
+I study Economics and Finance at Toronto Metropolitan University and work in branch banking at TD Bank Group. My independent projects explore how to check financial reports, compare investment strategies and interpret labour market data.
 
 ## Selected research
 
